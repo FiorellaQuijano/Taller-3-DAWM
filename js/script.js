@@ -4,7 +4,7 @@ function obtenerNumeros(){
     const n1= document.getElementById("num1").value;
     const n2= document.getElementById("num2").value;
     if (n1=== "" || n2 === ""){
-        mostrarResultado("resultadoCalc", "Los campos no pueden estar vacíos", true);
+        mostrarResultado("resultadosCalc", "Los campos no pueden estar vacíos", true);
         return null;
 
     }
