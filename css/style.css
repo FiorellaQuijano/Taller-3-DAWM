@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: azure;
+}
+
+section {
+    margin-bottom: 30px;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5PX #ccc;
+
+}
+
+button{
+    margin: 5px;
+}
+
+.error{
+    color: red;
+    font-weight: bold;
+}
+
+.exito{
+    color: green;
+    font-weight: bold;
+}

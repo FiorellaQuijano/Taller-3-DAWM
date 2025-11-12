@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller #3</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <h1>Taller práctico de JavaScript </h1>
+
+    <!-- Calculadora-->
+     <section>
+        <h2>Calculadora interactiva</h2>
+        <input type="number" id="num1" placeholder="Número 1" required>
+        <input type="number" id="num2" placeholder="Número 2" required>
+
+        <div>
+            <button id="btnSumar">Sumar</button>
+            <button id="btnRestar">Restar</button>
+            <button id="btnMultiplicar">Multiplicar</button>
+            <button id="btnDividir">Dividir</button>
+        </div>
+        <p id="resultadoCalc"></p>
+     </section>
+
+     <hr>
+
+
+     <!-- Formulario de registro con validación-->
+     <section>
+        <h2>Formulario de registro</h2>
+        <form id="formRegistro" name="formRegistro>
+            <label for= "TxtName"> Nombre y apellido: </label>
+				<input
+					type="text"
+					id="nombre"
+					name= "nombre"
+					placeholder=" Ingrese su nombre completo"
+					required>
+				<br><br>
+				
+				<label for="TxtEmail">Correo Electrónico:</label>
+				<input 
+					type="email" 
+					id="correo" 
+					name="correo" 
+					placeholder="ejemplo@correo.com" 
+					required>
+				<br><br>
+				
+				<label for="contrasena">Contraseña:</label>
+				<input 
+                    type="password" 
+					id="contrasena" 
+					name="contrasena" 
+					placeholder="***********" 
+					required>
+                
+				<br><br>
+
+                <label>Fecha de nacimiento:</label>
+                <input 
+                    type="date"
+                    id="fechaNac"
+                    name="fechaNac"
+                    placeholder="dd/mm/yyyy" 
+					required>
+
+
+				<button id="btn" type="submit">Registrar</button>
+			  </form>
+			  <p id="mensajeForm"> </p>
+        </form>
+     </section>
+     <hr>
+
+     <!-- Cálculo de diferencia de fechas-->
+     <section>
+        <h2>Diferencia entre fechas</h2>
+        <input type="date" id="fecha1">
+        <input type="date" id="fecha2">
+        <button id="btnCalcularFechas">Calcular diferencia</button>\
+        <p id="resultadoFechas"></p>
+    
+     </section>
+
+     <script src="js/script.js"></script>
+</body>
+</html>
